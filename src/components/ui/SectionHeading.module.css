@@ -1,0 +1,26 @@
+.container {
+  margin-bottom: 20px;
+}
+
+.cmdHeading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  color: var(--purple);
+  margin-bottom: 14px;
+  letter-spacing: 0.5px;
+  font-family: var(--mono);
+}
+
+.prompt {
+  color: var(--cyan);
+  font-weight: bold;
+}
+
+.cmdHeading::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(to right, var(--line), transparent);
+}

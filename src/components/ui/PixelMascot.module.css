@@ -1,0 +1,100 @@
+.mascotWrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  animation: float 4s ease-in-out infinite;
+}
+
+.pixelBot {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.antenna {
+  width: 4px;
+  height: 12px;
+  background: var(--line);
+  position: relative;
+  display: flex;
+  justify-content: center;
+}
+
+.orb {
+  width: 8px;
+  height: 8px;
+  background: var(--cyan);
+  border-radius: 50%;
+  position: absolute;
+  top: -8px;
+  box-shadow: 0 0 10px var(--cyan);
+  animation: blink 1.2s steps(1) infinite;
+}
+
+.head {
+  width: 48px;
+  height: 34px;
+  background: var(--bg-2);
+  border: 2px solid var(--cyan-dim);
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 12px rgba(0, 229, 255, 0.15);
+}
+
+.visor {
+  width: 36px;
+  height: 16px;
+  background: #000;
+  border-radius: 2px;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 0 4px;
+  border: 1px solid var(--line);
+}
+
+.eye {
+  width: 6px;
+  height: 6px;
+  background: var(--cyan);
+  box-shadow: 0 0 6px var(--cyan);
+}
+
+.neck {
+  width: 16px;
+  height: 6px;
+  background: var(--line);
+}
+
+.body {
+  width: 56px;
+  height: 40px;
+  background: var(--bg-1);
+  border: 2px solid var(--line);
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.chestLight {
+  width: 14px;
+  height: 14px;
+  background: var(--purple);
+  border-radius: 2px;
+  box-shadow: 0 0 10px var(--purple);
+}
+
+.speechBubble {
+  font-family: var(--pixel);
+  font-size: 8px;
+  color: var(--cyan);
+  background: var(--bg-1);
+  border: 1px solid var(--cyan-dim);
+  padding: 6px 10px;
+  letter-spacing: 1px;
+  text-shadow: 0 0 8px var(--cyan-glow);
+}

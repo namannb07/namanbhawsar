@@ -1,0 +1,119 @@
+.nav {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  backdrop-filter: blur(10px);
+  background: rgba(8, 10, 20, 0.72);
+  border-bottom: 1px solid var(--line-soft);
+  font-family: var(--mono);
+}
+
+.navInner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 18px 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-family: var(--pixel);
+  font-size: 13px;
+  color: var(--cyan);
+  letter-spacing: 1px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  background: var(--cyan);
+  box-shadow: 0 0 8px var(--cyan), 0 0 16px var(--cyan);
+  animation: blink 1.4s steps(1) infinite;
+}
+
+.navLinks {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.navLinks a {
+  font-size: 12.5px;
+  color: var(--muted);
+  padding: 8px 14px;
+  border: 1px solid transparent;
+  transition: all 0.2s ease;
+  position: relative;
+}
+
+.navLinks a::before {
+  content: '--';
+  color: var(--muted-2);
+  margin-right: 2px;
+}
+
+.navLinks a:hover {
+  color: var(--text);
+  border-color: var(--line);
+  background: var(--bg-2);
+}
+
+.navCta {
+  font-size: 12px;
+  color: var(--cyan) !important;
+  border: 1px solid var(--cyan-dim) !important;
+  background: rgba(0, 229, 255, 0.06);
+}
+
+.navCta::before {
+  content: './' !important;
+  color: var(--cyan) !important;
+}
+
+.navCta:hover {
+  background: rgba(0, 229, 255, 0.16) !important;
+  border-color: var(--cyan) !important;
+}
+
+.burger {
+  display: none;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.burger span {
+  width: 22px;
+  height: 2px;
+  background: var(--text);
+  transition: all 0.3s ease;
+}
+
+@media (max-width: 860px) {
+  .burger {
+    display: flex;
+  }
+
+  .navLinks {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: var(--bg-1);
+    border-bottom: 1px solid var(--line);
+    flex-direction: column;
+    padding: 20px;
+    gap: 12px;
+  }
+
+  .navLinks.open {
+    display: flex;
+  }
+}
