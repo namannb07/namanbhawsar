@@ -23,7 +23,7 @@ export default function About() {
           <div className={styles.aboutLinks}>
             <a
               className={styles.pillLink}
-              href="https://github.com/namanbhawsar"
+              href="https://github.com/namannb07"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -31,7 +31,7 @@ export default function About() {
             </a>
             <a
               className={styles.pillLink}
-              href="https://linkedin.com/in/namanbhawsar"
+              href="https://www.linkedin.com/in/naman-bhawsar-62285b33a"
               target="_blank"
               rel="noopener noreferrer"
             >

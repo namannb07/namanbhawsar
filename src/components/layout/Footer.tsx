@@ -15,7 +15,7 @@ export default function Footer() {
           </div>
         </div>
         <div className={styles.footCopy}>
-          © {new Date().getFullYear()} Naman Bhawsar. All rights reserved. Built with Next.js &amp; CSS Modules.
+          © {new Date().getFullYear()} Naman Bhawsar. All rights reserved. 
         </div>
       </div>
     </footer>

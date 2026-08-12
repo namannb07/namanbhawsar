@@ -131,7 +131,7 @@ export default function Contact() {
               {loading ? 'Transmitting...' : 'Transmit Message'}
             </button>
             <a
-              href="https://linkedin.com/in/namanbhawsar"
+              href="https://www.linkedin.com/in/naman-bhawsar-62285b33a"
               target="_blank"
               rel="noopener noreferrer"
               className="btn"
