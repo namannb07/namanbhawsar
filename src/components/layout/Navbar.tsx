@@ -10,7 +10,7 @@ export default function Navbar() {
     <nav className={styles.nav}>
       <div className={styles.navInner}>
         <div className={styles.logo}>
-          <span className={styles.dot}></span>NB_
+          <span className={styles.dot}></span>Naman
         </div>
 
         <button
