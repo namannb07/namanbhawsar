@@ -56,18 +56,10 @@
   border: 1px solid var(--line);
 }
 
-.eyeSocket {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  animation: heartPulse 1.4s ease-in-out infinite;
-}
-
 .eye {
   width: 6px;
   height: 6px;
   background: var(--cyan);
-  box-shadow: 0 0 8px var(--cyan), 0 0 14px var(--cyan);
   border-radius: 1px;
   animation: eyeBlink 3.8s ease-in-out infinite;
   transform-origin: center;
@@ -91,24 +83,11 @@
 }
 
 .chestLight {
-  width: 18px;
-  height: 18px;
-  background: rgba(255, 42, 109, 0.15);
-  border: 1px solid rgba(255, 42, 109, 0.5);
-  border-radius: 4px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  box-shadow: 0 0 10px rgba(255, 42, 109, 0.3);
-  animation: heartPulse 1.4s ease-in-out infinite;
-}
-
-.heartIcon {
-  width: 12px;
-  height: 12px;
-  color: #ff2a6d;
-  filter: drop-shadow(0 0 4px #ff2a6d);
-  animation: heartGlow 1.4s ease-in-out infinite;
+  width: 14px;
+  height: 14px;
+  background: var(--purple);
+  border-radius: 2px;
+  box-shadow: 0 0 10px var(--purple);
 }
 
 .speechBubble {
@@ -139,53 +118,5 @@
   96% {
     transform: scaleY(0.08);
     opacity: 0.2;
-  }
-}
-
-/* Heartbeat pulse animation: lub-dub double-beat rhythm */
-@keyframes heartPulse {
-  0% {
-    transform: scale(1);
-    filter: drop-shadow(0 0 2px var(--cyan));
-  }
-  14% {
-    transform: scale(1.3);
-    filter: drop-shadow(0 0 8px var(--cyan)) brightness(1.3);
-  }
-  28% {
-    transform: scale(1.1);
-    filter: drop-shadow(0 0 4px var(--cyan)) brightness(1.1);
-  }
-  42% {
-    transform: scale(1.4);
-    filter: drop-shadow(0 0 12px var(--cyan)) brightness(1.5);
-  }
-  70% {
-    transform: scale(1);
-    filter: drop-shadow(0 0 2px var(--cyan));
-  }
-  100% {
-    transform: scale(1);
-    filter: drop-shadow(0 0 2px var(--cyan));
-  }
-}
-
-/* Heart icon glowing animation */
-@keyframes heartGlow {
-  0%, 70%, 100% {
-    filter: drop-shadow(0 0 3px #ff2a6d);
-    opacity: 0.85;
-  }
-  14% {
-    filter: drop-shadow(0 0 10px #ff2a6d);
-    opacity: 1;
-  }
-  28% {
-    filter: drop-shadow(0 0 5px #ff2a6d);
-    opacity: 0.9;
-  }
-  42% {
-    filter: drop-shadow(0 0 14px #ff2a6d);
-    opacity: 1;
   }
 }
