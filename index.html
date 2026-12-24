@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5f0e8">
+  <meta name="description" content="Naman Bhawsar — AI Engineer specializing in industrial computer vision and edge AI deployment.">
+  <title>Naman Bhawsar — AI Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Naman Bhawsar home">NB<span>_</span></a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#about">about</a><a href="#projects">projects</a><a href="#experience">experience</a><a href="#education">education</a><a href="#contact">contact</a>
+    </nav>
+    <a class="availability" href="#contact"><span class="status-dot"></span> AVAILABLE FOR OPPORTUNITIES</a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+  </header>
+
+  <main id="top">
+    <section class="hero section-wrap">
+      <div class="hero-copy">
+        <div class="eyebrow mono"><span class="prompt">$</span> whoami</div>
+        <p class="hero-kicker">HELLO, I'M</p>
+        <h1>Naman<br><span class="name-highlight">Bhawsar</span><span class="period">.</span></h1>
+        <div class="hero-role">AI ENGINEER <span class="cross">×</span> EDGE VISION</div>
+        <p class="hero-description">An AI Engineer and passionate developer specializing in industrial computer vision, object detection, and edge AI deployment — turning pixels into production systems.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#projects">View My Work <span>↗</span></a>
+          <a class="button button-outline" href="#contact">Contact Me <span>↗</span></a>
+        </div>
+      </div>
+      <div class="hero-panel">
+        <div class="panel-top mono"><span>naman@edge-ai: ~</span><span class="window-dots">● ● ●</span></div>
+        <div class="code-window mono">
+          <p class="code-comment">$ cat role.json</p>
+          <pre>{
+  <span class="code-key">"focus"</span>: <span class="code-string">"Computer Vision + Edge AI"</span>,
+  <span class="code-key">"deploy_target"</span>: <span class="code-string">"NVIDIA Jetson"</span>,
+  <span class="code-key">"status"</span>: <span class="code-string">"shipping to production"</span>
+}</pre>
+          <div class="operational"><span class="status-dot"></span> SYSTEM: OPERATIONAL</div>
+        </div>
+        <div class="panel-sticker">BUILT<br>AT THE<br>EDGE ↘</div>
+        <div class="panel-footer mono">INFERENCE // REAL-TIME // ON-DEVICE</div>
+      </div>
+      <div class="hero-index mono">01 / PORTFOLIO — 2026</div>
+    </section>
+
+    <div class="ticker" aria-label="Specialties"><div class="ticker-track">COMPUTER VISION ✳ EDGE AI ✳ INDUSTRIAL AUTOMATION ✳ DEEP LEARNING ✳ NVIDIA JETSON ✳ COMPUTER VISION ✳ EDGE AI ✳ INDUSTRIAL AUTOMATION ✳</div></div>
+
+    <section class="section section-wrap" id="about">
+      <div class="section-heading"><span class="mono section-label">$ cat about.md</span><h2>About <span>Me</span></h2><span class="section-number mono">02</span></div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p class="lead">Building intelligent vision systems where cutting-edge artificial intelligence meets industrial automation.</p>
+          <p>My focus is on transforming complex visual data into robust, real-time automated solutions. With a strong emphasis on edge deployment, I specialize in bridging the gap between advanced deep learning architectures — such as Vision Transformers and CNNs — and physical hardware.</p>
+          <p>From optimizing models with TensorRT and DeepStream to seamless PLC integration, I architect end-to-end systems designed for high-performance, precision, and scalability.</p>
+          <div class="social-links"><a href="https://github.com/namannb07" target="_blank" rel="noopener">↳ GitHub <span>↗</span></a><a href="https://www.linkedin.com/in/naman-bhawsar-62285b33a" target="_blank" rel="noopener">↳ LinkedIn <span>↗</span></a></div>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card skill-yellow"><h3># AI / Machine Learning</h3><div class="tags"><span>Deep Learning</span><span>Computer Vision</span><span>Object Detection</span><span>Multi-Object Tracking</span><span>OCR</span><span>Vision Transformers</span><span>CNN-based Models</span></div></article>
+          <article class="skill-card skill-white"><h3># Frameworks & Deployment</h3><div class="tags"><span>PyTorch</span><span>FastAPI</span><span>Streamlit</span><span>NVIDIA Jetson</span><span>DeepStream SDK</span><span>TensorRT</span><span>CUDA</span><span>ONNX</span></div></article>
+          <article class="skill-card skill-lime"><h3># Industrial Automation</h3><div class="tags"><span>PLC Integration</span><span>Modbus TCP</span><span>Automated Sorting Systems</span></div></article>
+          <article class="skill-card skill-white"><h3># Programming & Tools</h3><div class="tags"><span>Python</span><span>OpenCV</span><span>NumPy</span><span>Pandas</span><span>Git</span><span>Linux</span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-wrap" id="projects">
+      <div class="section-heading"><span class="mono section-label">$ ls -la ./projects</span><h2>Featured <span>Projects</span></h2><span class="section-number mono">03</span></div>
+      <div class="projects-grid">
+        <article class="project-card project-yellow"><div class="project-top"><span class="project-num mono">01 / ROBOTICS</span><span class="project-symbol">↗</span></div><h3>OpenArm-Simulation</h3><p>MuJoCo physics simulation environment for the OpenArm robotic arm with real-time webcam hand-gesture tracking (MediaPipe Hands) and keyboard control.</p><div class="tags"><span>Python</span><span>MuJoCo</span><span>MediaPipe</span><span>OpenCV</span><span>NumPy</span></div><a class="project-link" href="https://github.com/namannb07/OpenArm-Simulation" target="_blank" rel="noopener">GitHub <span>↗</span></a></article>
+        <article class="project-card project-white"><div class="project-top"><span class="project-num mono">02 / EDGE AI</span><span class="project-symbol">↗</span></div><h3>LabeliT <small>— Edge-AI Auto Annotator</small></h3><p>TensorRT-accelerated bulk image annotation GUI for NVIDIA Jetson / JetPack Linux with local GPU pre-labeling (YOLO11, RF-DETR) and review-and-correct workflow.</p><div class="tags"><span>Python</span><span>TensorRT</span><span>CUDA</span><span>PyCUDA</span><span>OpenCV</span><span>YOLO / DETR</span></div><a class="project-link" href="https://github.com/namannb07/LabeliT" target="_blank" rel="noopener">GitHub <span>↗</span></a></article>
+        <article class="project-card project-lime"><div class="project-top"><span class="project-num mono">03 / CHEMISTRY AI</span><span class="project-symbol">↗</span></div><h3>Reactelligence <small>— AI Chemistry Lab</small></h3><p>Interactive AI-driven web application to analyse molecules, predict chemical properties, and explore reactions using Streamlit, RDKit, and ChemBERTa.</p><div class="tags"><span>Python</span><span>Streamlit</span><span>RDKit</span><span>ChemBERTa</span><span>PyTorch</span></div><div class="project-links"><a class="project-link" href="https://github.com/namannb07/Reactelligence" target="_blank" rel="noopener">GitHub ↗</a><a class="project-link" href="https://namanbhawsar.netlify.app/#" target="_blank" rel="noopener">Live Demo ↗</a></div></article>
+        <article class="project-card project-white"><div class="project-top"><span class="project-num mono">04 / GENERATIVE AI</span><span class="project-symbol">↗</span></div><h3>StyleBuddy <small>— AI Style Assistant</small></h3><p>Modern web application providing AI-driven fashion guidance, outfit feedback, and style recommendations powered by generative AI.</p><div class="tags"><span>Next.js</span><span>TypeScript</span><span>Google Genkit</span><span>Tailwind CSS</span><span>Firebase</span></div><div class="project-links"><a class="project-link" href="https://github.com/namannb07/StyleBuddy.git" target="_blank" rel="noopener">GitHub ↗</a><a class="project-link" href="https://namanbhawsar.netlify.app/#" target="_blank" rel="noopener">Live Demo ↗</a></div></article>
+        <article class="project-card project-white"><div class="project-top"><span class="project-num mono">05 / CV</span><span class="project-symbol">↗</span></div><h3>Sign Language Recognition</h3><p>AI-powered system to recognise and translate sign language gestures into text/speech using real-time hand gesture recognition with CNN models.</p><div class="tags"><span>Python</span><span>OpenCV</span><span>Tkinter</span><span>CNN</span></div><a class="project-link" href="https://github.com/namannb07" target="_blank" rel="noopener">GitHub <span>↗</span></a></article>
+        <article class="project-card project-yellow"><div class="project-top"><span class="project-num mono">06 / SYSTEMS</span><span class="project-symbol">↗</span></div><h3>CPU-J</h3><p>JavaFX-based desktop application that mimics CPU-Z, providing detailed real-time system hardware information and performance metrics.</p><div class="tags"><span>JavaFX</span><span>Java</span><span>OSHI</span></div><a class="project-link" href="https://github.com/namannb07/CPU-J" target="_blank" rel="noopener">GitHub <span>↗</span></a></article>
+        <article class="project-card project-lime"><div class="project-top"><span class="project-num mono">07 / WEB APP</span><span class="project-symbol">↗</span></div><h3>Student Performance Dashboard</h3><p>Dynamic dashboard for tracking student performance and providing real-time score updates to parents via a web interface.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>PHP</span><span>MySQL</span></div><a class="project-link" href="https://github.com/namannb07/ssvm" target="_blank" rel="noopener">GitHub <span>↗</span></a></article>
+        <article class="project-card project-white"><div class="project-top"><span class="project-num mono">08 / CIVIC TECH</span><span class="project-symbol">↗</span></div><h3>SafaiSetu</h3><p>Sanitation management app designed for smart cities to streamline urban cleanliness operations and coordinate field teams.</p><div class="tags"><span>JavaFX</span><span>Java</span><span>JDBC</span><span>MySQL</span></div><a class="project-link" href="https://github.com/namannb07/SafaiSetu.git" target="_blank" rel="noopener">GitHub <span>↗</span></a></article>
+      </div>
+    </section>
+
+    <section class="section section-wrap" id="experience">
+      <div class="section-heading"><span class="mono section-label">$ cat experience.log</span><h2>Work <span>Experience</span></h2><span class="section-number mono">04</span></div>
+      <div class="timeline">
+        <article class="timeline-item"><div class="timeline-date mono">JAN 2026 — JUN 2026</div><div class="timeline-content"><div class="timeline-head"><h3>AI / Edge Vision Research Intern</h3><span class="role-stamp">RESEARCH / EDGE AI</span></div><h4>Quasi Intelligence PVT LTD</h4><ul><li>Architected TensorRT-optimized computer vision pipelines for real-time defect detection on NVIDIA Jetson Orin Nano edge devices.</li><li>Integrated Modbus TCP protocol with PLC hardware for automatic rejection mechanisms in simulated conveyor belt systems.</li><li>Developed custom YOLO v11 object tracking and multi-camera stream processing with DeepStream SDK.</li></ul><div class="tags"><span>NVIDIA Jetson</span><span>TensorRT</span><span>DeepStream</span><span>Python</span><span>Modbus TCP</span><span>PLC Integration</span></div></div></article>
+        <article class="timeline-item"><div class="timeline-date mono">JUL 2026 — NOW</div><div class="timeline-content"><div class="timeline-head"><h3>Robotics Engineer</h3><span class="role-stamp role-current">CURRENT</span></div><h4>ShipCube PVT LTD</h4><ul><li>Built OpenArm MuJoCo simulation environment with MediaPipe hand tracking for real-time robotic teleoperation.</li><li>Developed automated image annotation software reducing dataset labeling time by 60%.</li></ul><div class="tags"><span>PyTorch</span><span>OpenCV</span><span>MuJoCo</span><span>MediaPipe</span><span>Streamlit</span><span>RDKit</span></div></div></article>
+      </div>
+    </section>
+
+    <section class="section section-wrap" id="education">
+      <div class="section-heading"><span class="mono section-label">$ cat education.log</span><h2>My <span>Education</span></h2><span class="section-number mono">05</span></div>
+      <div class="education-grid">
+        <article class="education-card edu-yellow"><span class="mono edu-date">SEP 2024 — JUN 2026</span><h3>Master of Computer Application</h3><p>Shri G S Institute of Technology & Science</p><div class="grade">8.72 <small>CGPA</small></div></article>
+        <article class="education-card edu-white"><span class="mono edu-date">SEP 2021 — SEP 2024</span><h3>Bachelor of Computer Application</h3><p>Govt Holkar Science College, Indore</p><div class="grade">8.02 <small>CGPA</small></div></article>
+        <article class="education-card edu-white"><span class="mono edu-date">JUL 2020 — MAY 2021</span><h3>10+2</h3><p>Govt Boys HS School, Pipalrawan</p><div class="grade">92.8<small>%</small></div></article>
+        <article class="education-card edu-lime"><span class="mono edu-date">JUL 2018 — MAY 2019</span><h3>10th</h3><p>Saraswati Shishu Vidhya Mandir, Pipalrawan</p><div class="grade">91.8<small>%</small></div></article>
+      </div>
+    </section>
+
+    <section class="contact-section section-wrap" id="contact">
+      <div class="contact-head"><span class="mono section-label">$ ./contact.sh --run</span><span class="open-stamp">[ OPEN TO WORK ]</span></div>
+      <div class="contact-grid"><div><h2>Got a project<br>in <span>mind?</span></h2><p>I'm currently open for new opportunities, research collaborations, or edge AI projects. Send a direct transmission below!</p><a class="linkedin-big" href="https://www.linkedin.com/in/naman-bhawsar-62285b33a" target="_blank" rel="noopener">Connect on LinkedIn ↗</a></div>
+      <form class="contact-form" id="contact-form">
+        <label class="mono" for="name">$ input --name</label><input id="name" name="name" type="text" placeholder="Your name" required>
+        <label class="mono" for="email">$ input --email</label><input id="email" name="email" type="email" placeholder="you@company.com" required>
+        <label class="mono" for="message">$ input --message</label><textarea id="message" name="message" rows="4" placeholder="Tell me about your project..." required></textarea>
+        <button class="button button-dark submit-button" type="submit">Transmit Message <span>↗</span></button>
+        <p class="form-note" id="form-note">Contact form needs an email service endpoint to transmit messages.</p>
+      </form></div>
+    </section>
+  </main>
+
+  <footer class="footer section-wrap"><div class="footer-top"><a class="brand" href="#top">NB<span>_</span></a><p class="mono">NB_ // NAMAN BHAWSAR</p><nav class="footer-nav"><a href="#about">about</a><a href="#projects">projects</a><a href="#experience">experience</a><a href="#education">education</a><a href="#contact">contact</a></nav></div><div class="footer-bottom mono"><span>© 2026 Naman Bhawsar. All rights reserved.</span><a href="#top">BACK TO TOP ↑</a></div></footer>
+</body>
+</html>
